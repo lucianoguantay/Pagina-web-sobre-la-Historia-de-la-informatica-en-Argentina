@@ -1,0 +1,117 @@
+
+body{
+    background-color: #121c35;
+    
+}
+.navbar a{
+    color: white;
+    
+}
+.navbar a:hover {
+    color: rgb(237, 14, 155);
+    border-bottom: 2px solid rgb(25, 7, 48);
+}
+.navbar .btn-menu{
+
+    border-radius: 20px;
+    padding: 10px;
+    color: white;
+}
+.navbar .btn-menu:hover {
+    background-color: #611647;
+    color: rgb(253, 253, 253);
+    box-shadow: 0 0 15px rgba(182, 121, 182, 0.6);
+}
+.carousel-caption {
+    background-color: rgba(18, 28, 53, 0.8);
+    border-radius: 15px; 
+    padding: 10px;
+}
+
+.carousel-caption h5 {
+    color: #ff69b4; 
+    font-size: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); /* Sombraa negra extra */
+}
+
+.carousel-caption p {
+    color: #ffffff; 
+    font-size: 20px;
+}
+.carousel-item img{
+    max-height: 500px;
+    object-fit: cover;
+    object-position: top;
+}
+.titulo{
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+    
+    background: linear-gradient(90deg, #261e22, #c04ce7);
+    -webkit-background-clip: text; /* Recorta el fondo al texto */
+    -webkit-text-fill-color: transparent; /*Hace transparente al texto ==> veo el fondo multicolor*/
+
+}
+.tarjeta-pagina{
+    background-color: #1a1d24;
+    color: #cbd5e1;
+    border:none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+.tarjeta-pagina:hover{
+    transform: translateY(-8px);                /*Se desplaza hacia arriba*/
+    box-shadow: 0 15px 30px rgba(171, 73, 204, 0.15);
+}
+.btn{
+    color:white;
+    border-radius: 30px;
+    background-color: rgb(173, 79, 166);
+}
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255, 124, 188, 0.4);
+}
+.card-body h5{
+    color: rgb(189, 15, 102);
+}
+.contenedor{
+    display: flex;  /* Los pone uno al lado del otro*/
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+.miniContenedor{
+    height: 150px;
+    width: 220px;
+    background-color: #ff7cbc;
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    align-items: center;        /*Alinea verticalmente*/
+    justify-content: center;    /*Alinea horizontalmente*/
+    font-family: 'Franklin Gothic Medium';
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+.miniContenedor:hover{
+    transform: scale(1.1);
+    background-color: #2a2d2f;
+    border-color:#ff7cbc;
+    box-shadow: 10px 8px 15px rgba(240, 13, 153, 0.2);
+}
+.miniContenedor:hover a{
+    color: rgb(234, 184, 219);
+}
+.miniContenedor a{
+    text-decoration: none;
+    color: rgb(54, 18, 38);
+    font-size: 20px;
+}
+.footer-firma {
+    text-align: center;
+    margin: 10px;
+    color: #64748b;
+    font-size: 15px;
+}
