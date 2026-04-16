@@ -1,18 +1,14 @@
-
 body{
     background-color: #121c35;
-    
 }
 .navbar a{
     color: white;
-    
 }
 .navbar a:hover {
     color: rgb(237, 14, 155);
     border-bottom: 2px solid rgb(25, 7, 48);
 }
 .navbar .btn-menu{
-
     border-radius: 20px;
     padding: 10px;
     color: white;
@@ -51,7 +47,6 @@ body{
     background: linear-gradient(90deg, #261e22, #c04ce7);
     -webkit-background-clip: text; /* Recorta el fondo al texto */
     -webkit-text-fill-color: transparent; /*Hace transparente al texto ==> veo el fondo multicolor*/
-
 }
 .tarjeta-pagina{
     background-color: #1a1d24;
