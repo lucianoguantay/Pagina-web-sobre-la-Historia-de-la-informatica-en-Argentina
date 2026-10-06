@@ -69,7 +69,7 @@ body{
     box-shadow: 0 5px 15px rgba(255, 124, 188, 0.4);
 }
 .card-body h5{
-    color: rgb(189, 15, 102);
+    color: #bd0f66;
 }
 .contenedor{
     display: flex;  /* Los pone uno al lado del otro*/
@@ -94,7 +94,7 @@ body{
     transform: scale(1.1);
     background-color: #2a2d2f;
     border-color:#ff7cbc;
-    box-shadow: 10px 8px 15px rgba(240, 13, 153, 0.2);
+    box-shadow: 10px 8px 15px #f00d9933;
 }
 .miniContenedor:hover a{
     color: rgb(234, 184, 219);
